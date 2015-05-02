@@ -1,6 +1,6 @@
 The code of the RISE V2G project has its origin in the research project <a href="http://izeus.kit.edu" target="_blank">iZEUS</a>, funded by the Federal Ministry for Economic Affairs and Energy and conducted at the Karlsruhe Institute of Technology, Germany. The first prototype of an <a href="http://www.iso.org/iso/home/store/catalogue_tc/catalogue_detail.htm?csnumber=55366" target="_blank">ISO/IEC 15118-2</a> implementation has been realised by Marc Mültin within the course of this research project at the Institute of Applied Informatics and Formal Description Methods (AFIB). This prototype has since been reworked and further enhanced by its original author during his employment at Chargepartner GmbH, a software-as-a-service specialist in the e-mobility market.
 
-## Version 0.9
+### Version 0.9
 The project currently focuses on the implementation of part 2 (ISO/IEC 15118-2) of this standard defining the protocol requirements from the network up to the application layer (layer 3 to 7 of the ISO/OSI layer model) for the conductive charging scenario. This version provides a full implementation of this part including cryptographic functionality to enable TLS communication and XML signatures. The only feature not implemented is the OCSP (Online Certificate Status Protocol). Further testing is required by third parties to assure the correct implementation of all requirements listed in ISO/IEC 15118-2.
 
 **The first release is currently under review by the Eclipse Foundation IP team (status: May 1st, 2015), so stay tuned.**
